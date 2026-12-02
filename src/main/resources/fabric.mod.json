@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "sixbellclips",
+  "version": "${version}",
+  "name": "Sixbell Clips",
+  "description": "Press a key to save the last minute as a clip. Replay it in-game with hitboxes, free camera and a timeline, or export it as a GIF or video.",
+  "authors": ["Sixbell Studios"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.sixbell.clips.ClipsMod"] },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "icon": "assets/sixbellclips/icon.png"
+}
